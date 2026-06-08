@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>博士班研究計畫｜Lucian Lee 的個人網站</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .plan-note {
+            background-color: #f8fbff;
+            border: 1px solid #c9d8ea;
+            padding: 16px 18px;
+            margin-bottom: 24px;
+        }
+
+        .plan-note p {
+            margin: 0;
+        }
+
+        .research-question-list li,
+        .method-list li {
+            margin-bottom: 8px;
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        .tag-list li {
+            background-color: #f0f5fb;
+            border: 1px solid #c9d8ea;
+            color: #244b75;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Lucian Lee 的個人網站</h1>
+        <p>研究筆記｜生活紀錄</p>
+    </header>
+
+    <nav>
+        <a href="index.html">首頁</a>
+        <a href="about.html">關於我</a>
+        <a href="blog.html">文章</a>
+        <a href="projects.html">作品</a>
+        <a href="research-plan.html" class="active">博士班研究計畫</a>
+        <a href="life.html">生活</a>
+        <a href="contact.html">聯絡</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>博士班研究計畫</h2>
+            <div class="plan-note">
+                <p>
+                    這個頁面目前作為博士班研究計畫的整理草稿，主要用來梳理未來想投入的研究方向、
+                    研究問題、方法設計與過去經驗之間的連結。後續可依申請學校、教授研究方向與推甄需求再調整成正式版本。
+                </p>
+            </div>
+
+            <h3>暫定研究主題</h3>
+            <p>
+                跨領域資料分析、時間序列異常偵測與科學機器學習於複雜系統建模之應用研究。
+            </p>
+
+            <ul class="tag-list">
+                <li>Cross-disciplinary Data Analysis</li>
+                <li>Time Series</li>
+                <li>Anomaly Detection</li>
+                <li>Scientific Machine Learning</li>
+                <li>Engineering Data Modeling</li>
+                <li>Climate Model Parameter Optimization</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>研究動機</h2>
+            <p>
+                隨著工程系統、氣候模式、製造設備與感測器資料規模不斷增加，如何從複雜、高維且具時間變化特性的資料中
+                找出關鍵特徵、辨識異常行為，並建立可解釋且可應用的模型，已成為跨領域研究與產業應用的重要課題。
+            </p>
+            <p>
+                我過去的研究與實作經驗涵蓋通訊系統異常偵測、工業 AI 瑕疵辨識，以及目前在氣候模式參數優化中的
+                科學資料分析工作。這些經驗讓我逐漸形成一個研究主軸：結合資料分析、機器學習與領域知識，
+                建立能夠協助複雜系統理解、預測與優化的方法。
+            </p>
+        </section>
+
+        <section>
+            <h2>研究問題</h2>
+            <ul class="research-question-list">
+                <li>如何在高維、多變數與時間序列資料中，有效辨識關鍵特徵與異常模式？</li>
+                <li>如何結合機器學習、敏感度分析與領域知識，提升複雜系統的建模與參數調校效率？</li>
+                <li>如何讓異常偵測模型不只追求準確率，也具備可解釋性、穩定性與跨領域應用能力？</li>
+                <li>如何將通訊、製造、氣候模擬等不同領域中的資料分析經驗，整理成可遷移的方法框架？</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>預計研究方法</h2>
+            <ul class="method-list">
+                <li>資料前處理與特徵工程：針對時間序列、科學模擬資料與工程資料進行清理、標準化與特徵設計。</li>
+                <li>時間序列建模：研究 RNN、GRU、CNN-based time series model 或 Transformer-based model 於預測與異常偵測上的應用。</li>
+                <li>異常偵測方法：結合預測誤差、統計距離、Isolation Forest 或其他無監督方法進行異常分數建構。</li>
+                <li>敏感度分析與參數篩選：使用 Sobol 敏感度分析、歷史匹配或替代模型協助縮小參數空間。</li>
+                <li>跨領域驗證：將方法應用於氣候模式資料、工程系統資料、製造檢測資料或感測器資料，評估模型泛化能力。</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>與過去經驗的連結</h2>
+            <p>
+                我的碩士研究將 DeepAnt 時間序列異常偵測模型應用於 OFDM 通訊系統中的脈衝雜訊辨識，
+                使我累積了訊號處理、模型訓練、異常分數計算與效能評估的經驗。後續在工業 AI 瑕疵辨識專案中，
+                我也接觸到真實場域資料、影像品質差異與模型落地部署問題。
+            </p>
+            <p>
+                目前在中央研究院環境變遷研究所人為氣候變遷專題中心擔任研究助理，則讓我進一步接觸大型科學模擬資料、
+                氣候模式參數優化、Sobol 敏感度分析與歷史匹配等方法。這些經驗共同構成我未來博士班研究的基礎。
+            </p>
+        </section>
+
+        <section>
+            <h2>預期貢獻</h2>
+            <p>
+                本研究期望建立一套結合資料分析、時間序列建模、異常偵測與參數優化的跨領域研究框架，
+                使模型不只用於單一資料集或單一任務，而能延伸至不同工程與科學資料場景。長期而言，
+                我希望此研究能協助提升複雜系統的資料分析效率、異常辨識能力與模型調校品質。
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Lucian Lee. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

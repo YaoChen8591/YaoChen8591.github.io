@@ -1,0 +1,105 @@
+body {
+    font-family: "Microsoft JhengHei", Arial, sans-serif;
+    background-color: #f7f3e8;
+    color: #222;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin: 0;
+}
+
+nav {
+    background-color: #444;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover,
+nav a.active {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #ccc;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h1, h2, h3 {
+    color: #333;
+}
+
+.post {
+    border-bottom: 1px dashed #aaa;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.post:last-child {
+    border-bottom: none;
+}
+
+.date {
+    color: #777;
+    font-size: 14px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    background-color: #fafafa;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+footer {
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+a {
+    color: #0055aa;
+}
+
+@media (max-width: 700px) {
+    main {
+        width: 90%;
+        padding: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}

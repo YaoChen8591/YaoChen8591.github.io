@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>關於我｜Lucian Lee 的個人網站</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* about.html 專用版面：左側內容，右側照片與學經歷 */
+        main.about-page {
+            width: 92%;
+            max-width: 1180px;
+            margin: 30px auto;
+            background-color: transparent;
+            padding: 0;
+            border: none;
+        }
+
+        .about-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 300px;
+            gap: 32px;
+            align-items: start;
+        }
+
+        .about-content {
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 30px 34px;
+        }
+
+        .about-sidebar {
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 18px;
+            position: sticky;
+            top: 20px;
+        }
+
+        .profile-photo {
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            background-color: #eee;
+            border: 1px solid #bbb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            margin-bottom: 18px;
+        }
+
+        .profile-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .profile-photo.no-photo::after {
+            content: "請放入 profile.jpg";
+            color: #777;
+            font-size: 14px;
+        }
+
+        .about-content h2 {
+            color: #0055aa;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 6px;
+            margin-top: 0;
+        }
+
+        .about-content h2::before {
+            content: "▸ ";
+            color: #0055aa;
+        }
+
+        .about-content section {
+            margin-bottom: 34px;
+        }
+
+        .about-content section:last-child {
+            margin-bottom: 0;
+        }
+
+        .about-content p {
+            text-align: justify;
+        }
+
+        /* 右側學經歷格式 */
+        .side-info {
+            font-family: "Microsoft JhengHei", Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.45;
+            color: #333;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .info-icon {
+            width: 18px;
+            min-width: 18px;
+            margin-top: 3px;
+            color: #c94f17;
+        }
+
+        .info-title {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .info-content div {
+            margin-bottom: 1px;
+        }
+
+        .side-divider {
+            border-top: 1px solid #ddd;
+            margin: 16px 0 14px;
+        }
+
+        .sidebar-section-title {
+            color: #0055aa;
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .keyword-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            padding-left: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        .keyword-list li {
+            background-color: #f0f5fb;
+            border: 1px solid #c9d8ea;
+            color: #244b75;
+            padding: 3px 9px;
+            border-radius: 999px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 850px) {
+            .about-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .about-sidebar {
+                position: static;
+                order: -1;
+            }
+
+            .profile-photo {
+                max-width: 260px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Lucian Lee 的個人網站</h1>
+        <p>研究筆記｜生活紀錄</p>
+    </header>
+
+    <nav>
+        <a href="index.html">首頁</a>
+        <a href="about.html" class="active">關於我</a>
+        <a href="blog.html">文章</a>
+        <a href="projects.html">作品</a>
+        <a href="research-plan.html">博士班研究計畫</a>
+        <a href="life.html">生活</a>
+        <a href="contact.html">聯絡</a>
+    </nav>
+
+    <main class="about-page">
+        <div class="about-layout">
+
+            <article class="about-content">
+                <section>
+                    <h2>個人簡介</h2>
+
+                    <p>
+                        你好，我是 Lucian Lee（李曜辰）。我畢業於元智大學電機工程學系，
+                        並取得國立臺灣科技大學電機工程碩士學位。我的研究與實作背景涵蓋電機工程、
+                        通訊系統、機器學習、深度學習、時間序列分析、異常偵測與電腦視覺等領域。
+                        目前任職於中央研究院環境變遷研究所人為氣候變遷專題中心，擔任研究助理，
+                        參與氣候模式分析與地球系統模式參數優化相關研究。
+                    </p>
+
+                    <p>
+                        我不希望將自己侷限於單一領域，而是希望成為能結合程式設計、資料分析、
+                        模型建構與問題理解能力的跨領域實作者。從通訊系統中的脈衝雜訊異常偵測、
+                        工業場域中的瑕疵辨識，到目前的氣候模式參數調校與科學資料分析，
+                        我的核心興趣始終圍繞在如何從複雜資料中找出關鍵特徵，並透過模型與系統化流程協助解決實際問題。
+                    </p>
+                </section>
+
+                <section>
+                    <h2>成長背景與個人特質</h2>
+
+                    <p>
+                        我成長於一個重視自由、支持與互相尊重的家庭環境。家人給予我足夠的空間探索興趣，
+                        也讓我在求學與生活中逐漸養成獨立思考、主動嘗試與對自己負責的態度。從學生時期開始，
+                        我便對數理邏輯、程式設計與問題拆解保持高度興趣，這也成為我後續投入電機工程、
+                        AI 模型與資料分析領域的重要基礎。
+                    </p>
+
+                    <p>
+                        個性上，我屬於主動、樂於學習且重視溝通的人。面對新的任務時，我習慣先釐清問題脈絡，
+                        再將複雜問題拆解成可執行的步驟，並透過實作、測試與修正逐步找到解法。
+                        我也喜歡透過與他人討論來交換想法、釐清問題，並共同找出更好的解決方式。
+                    </p>
+
+                    <p>
+                        研究所期間，我曾主動安排討論會議，協助同學與學弟釐清實驗流程、分析模型結果，
+                        並一起排查程式與實驗問題。我也會參與他們的實驗設計與結果討論，
+                        這些經驗讓我更深刻理解，研究與工程開發不只是個人的技術能力，
+                        也需要良好的溝通、協作與問題整合能力。
+                    </p>
+
+                    <p>
+                        在研究與工程專案中，我重視的不只是完成結果，也包含流程整理、問題回溯、
+                        團隊溝通與後續可維護性。我相信這些能力對跨領域研究、博士班訓練與軟體工程實務都相當重要。
+                    </p>
+                </section>
+
+                <section>
+                    <h2>跨領域研究與實作經驗</h2>
+
+                    <p>
+                        我的研究與實作經驗橫跨通訊系統、深度學習、工業瑕疵辨識與氣候科學資料分析。
+                        目前我任職於中央研究院環境變遷研究所人為氣候變遷專題中心，擔任研究助理，
+                        主要參與中綱計畫中地球系統模式的分析與參數優化。這份工作讓我能夠將過去在
+                        電機工程、機器學習與資料處理中累積的能力，延伸應用於氣候科學與大型科學模擬資料。
+                    </p>
+
+                    <p>
+                        在目前的研究工作中，我協助執行氣候模式的微擾參數系集（PPE）實驗，
+                        並結合機器學習方法、Sobol 敏感度分析與歷史匹配（History Matching）等技術，
+                        分析不同參數對模式輸出結果的影響。透過這些資料驅動方法，研究團隊可以更有效率地
+                        篩選重要參數、縮小可能的參數空間，並提升後續模式調校與實驗設計的效率。
+                    </p>
+
+                    <p>
+                        在碩士研究階段，我的論文聚焦於通訊系統中的異常偵測，研究如何將 DeepAnt
+                        時間序列異常偵測模型應用於 OFDM 系統中的脈衝雜訊辨識。此研究結合通訊系統模擬、
+                        訊號處理、深度學習模型、異常分數計算與效能評估，使我累積了從理論理解、
+                        程式實作到實驗分析的完整研究經驗。此外，我也曾協助實驗室同儕進行通訊系統與
+                        深度學習相關論文的模型模擬與結果分析，培養了研究協作與技術整合能力。
+                    </p>
+
+                    <p>
+                        除了學術研究，我也曾於艾新科環保材料擔任演算法工程師，投入工業 AI 瑕疵辨識系統的開發與導入。
+                        在專案中，我使用 YOLO 系列模型進行產品表面缺陷偵測，參與影像資料標註、資料前處理、
+                        模型訓練、測試分析與實際產線驗證。這段經驗讓我理解 AI 模型在真實場域中不只需要準確率，
+                        還必須考量資料品質、設備條件、影像環境、部署流程與現場需求，也強化了我將模型落地到實際系統的能力。
+                    </p>
+                </section>
+
+                <section>
+                    <h2>教學經驗</h2>
+
+                    <p>
+                        除了研究與工程實作，我也長期累積教學輔導經驗，曾協助國中與高中學生進行數學、
+                        自然與社會科目的學習。教學過程中，我會依照不同學生的程度與理解方式調整說明邏輯，
+                        將抽象或複雜的概念拆解成更容易吸收的步驟。
+                    </p>
+
+                    <p>
+                        這段經驗讓我培養出清楚表達、耐心溝通與系統化整理知識的能力。對我而言，
+                        教學不只是單向傳遞知識，也是一種理解問題、觀察需求並調整表達方式的訓練。
+                        這樣的能力也能延伸到研究與工程工作中，無論是說明模型結果、整理實驗流程，
+                        或與跨領域成員討論問題，都能幫助技術內容被更有效地理解與應用。
+                    </p>
+                </section>
+
+                <section>
+                    <h2>未來發展方向</h2>
+
+                    <p>
+                        未來若有機會攻讀博士班，我希望投入資料分析、機器學習與深度學習相關研究。
+                        對我而言，資料不一定侷限於特定領域，無論是氣候資料、工程系統資料、
+                        製造資料、感測器資料或其他複雜資料，我都希望能透過程式設計、資料處理與模型建構，
+                        從資料中找出有意義的特徵與規律，進一步協助解釋問題或建立可應用的分析方法。
+                    </p>
+
+                    <p>
+                        我目前希望持續累積跨領域資料分析與模型實作能力，並將過去在電機工程、
+                        通訊系統、工業 AI 與氣候模式分析中的經驗，作為未來研究發展的基礎。
+                        相較於限定某一種資料或單一應用場景，我更希望訓練自己具備面對不同資料型態時，
+                        能夠理解問題、整理資料、選擇合適模型並完成實驗驗證的能力。
+                    </p>
+
+                    <p>
+                        在職涯方向上，我希望以軟體工程師作為主要發展目標，並不侷限於特定產業或單一工作內容。
+                        只要工作內容能讓我持續運用程式設計、系統開發、資料處理或模型分析能力，
+                        都是我願意投入並持續成長的方向。若未來的工作能進一步與研究、資料分析、
+                        機器學習或深度學習應用結合，會是我更理想的發展路線。
+                    </p>
+                </section>
+
+            </article>
+
+            <aside class="about-sidebar">
+                <div class="profile-photo">
+                    <!-- 把你的個人照片放在 about.html 同一個資料夾，檔名改成 profile.jpg -->
+                    <img src="MAIN201211151844000260154840962.jpg" alt="Lucian Lee 個人照片" onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');">
+                </div>
+
+                <div class="side-info">
+
+                                        
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 448 512" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M437.2 403.5 319.1 216V64h8.9c13.3 0 24-10.7 24-24S341.3 16 328 16H120C106.7 16 96 26.7 96 40s10.7 24 24 24h8.9v152L10.8 403.5C-18.5 450 15 512 70 512h308c55 0 88.5-62 59.2-108.5zM176.9 240c4.6-7.3 7.1-15.8 7.1-24V64h80v152c0 8.2 2.5 16.7 7.1 24l75.2 120H101.7l75.2-120z"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <div class="info-title">研究助理</div>
+                            <div>中央研究院</div>
+                            <div>環境變遷研究所</div>
+                            <div>人為氣候變遷專題中心（現職）</div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 448 512" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M96 0C43 0 0 43 0 96v320c0 53 43 96 96 96h288c17.7 0 32-14.3 32-32s-14.3-32-32-32H96c-17.7 0-32-14.3-32-32s14.3-32 32-32h288c17.7 0 32-14.3 32-32V32c0-17.7-14.3-32-32-32H96zm32 112c0-8.8 7.2-16 16-16h192c8.8 0 16 7.2 16 16s-7.2 16-16 16H144c-8.8 0-16-7.2-16-16zm16 48h192c8.8 0 16 7.2 16 16s-7.2 16-16 16H144c-8.8 0-16-7.2-16-16s7.2-16 16-16z"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <div class="info-title">教學經歷</div>
+                            <div>國、高中數學、自然、社會輔導老師</div>
+                            <div>2019.07–2025.09</div>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 512 512" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M184 48h144c4.4 0 8 3.6 8 8v40H176V56c0-4.4 3.6-8 8-8zm-56 8v40H64C28.7 96 0 124.7 0 160v96h512v-96c0-35.3-28.7-64-64-64h-64V56c0-30.9-25.1-56-56-56H184c-30.9 0-56 25.1-56 56zM512 288H320v32c0 17.7-14.3 32-32 32h-64c-17.7 0-32-14.3-32-32v-32H0v128c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V288z"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <div class="info-title">演算法工程師</div>
+                            <div>艾新科環保材料有限公司</div>
+                            <div>2024.11–2025.06</div>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 640 512" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M320 32 0 160l320 128 320-128L320 32zM128 234.7V320c0 70.7 86 128 192 128s192-57.3 192-128v-85.3L320 320 128 234.7zM544 210.7v111.6c-19.1 11.1-32 31.7-32 55.4 0 23.4 12.6 43.8 31.4 55l-22.6 45.2c-6.2 12.4 2.8 26.1 16.7 26.1h77c13.9 0 22.9-13.7 16.7-26.1l-22.6-45.2c18.8-11.2 31.4-31.6 31.4-55 0-23.7-12.9-44.3-32-55.4V185.1l-64 25.6z"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <div class="info-title">碩士</div>
+                            <div>國立臺灣科技大學</div>
+                            <div>電機工程系研究所</div>
+                            <div>2021.09–2024.08</div>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 640 512" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M320 32 0 160l320 128 320-128L320 32zM128 234.7V320c0 70.7 86 128 192 128s192-57.3 192-128v-85.3L320 320 128 234.7zM544 210.7v111.6c-19.1 11.1-32 31.7-32 55.4 0 23.4 12.6 43.8 31.4 55l-22.6 45.2c-6.2 12.4 2.8 26.1 16.7 26.1h77c13.9 0 22.9-13.7 16.7-26.1l-22.6-45.2c18.8-11.2 31.4-31.6 31.4-55 0-23.7-12.9-44.3-32-55.4V185.1l-64 25.6z"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <div class="info-title">學士</div>
+                            <div>元智大學</div>
+                            <div>電機工程學系</div>
+                            <div>2017.09–2021.06</div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="side-divider"></div>
+
+                    <div class="sidebar-section-title">研究興趣</div>
+                    <ul class="keyword-list">
+						<li>Machine Learning</li>
+						<li>Deep Learning</li>
+						<li>Artificial Intelligence</li>
+                        <li>Data Analysis</li>
+                    </ul>
+
+                    <div class="side-divider"></div>
+
+                    <div class="sidebar-section-title">技術能力</div>
+                    <ul class="keyword-list">
+                        <li>Python</li>
+                    </ul>
+
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Lucian Lee. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
